@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/Counter-Application/static/css/main.8cca054b.css",
+    "main.js": "/Counter-Application/static/js/main.dc618541.js",
+    "index.html": "/Counter-Application/index.html",
+    "main.8cca054b.css.map": "/Counter-Application/static/css/main.8cca054b.css.map",
+    "main.dc618541.js.map": "/Counter-Application/static/js/main.dc618541.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.8cca054b.css",
+    "static/js/main.dc618541.js"
+  ]
+}
